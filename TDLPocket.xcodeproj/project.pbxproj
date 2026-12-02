@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		036EC3DFF5F43EFF695BA70E /* MediaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B6FD40BAA78DC7FC239740 /* MediaViews.swift */; };
+		27C507BB6372930C08BA5968 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33A866149D469CEB8F93EA4E /* Keychain.swift */; };
+		29436B571F69F16EC6A0B195 /* Mobile.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 55A05843983DEF9334A8CE44 /* Mobile.xcframework */; };
+		2CD825F2A5D6427704680741 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF8E38DB0DF54EAD4C6A7C87 /* AppModel.swift */; };
+		3D68BAE82E6A0F24D9B72A44 /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = F08A754130C78C31C48E887A /* ThirdPartyNotices.txt */; };
+		7E739B19D7CB06645FDFA55E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C035B9091BCCE358D1108714 /* ContentView.swift */; };
+		8459370DBACF9644DA609963 /* Info 2.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2A376F8B41396823C163A687 /* Info 2.plist */; };
+		BDDDA10A1FD24521ED1B6164 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1F9497DBCB1938B230AC604 /* Assets.xcassets */; };
+		EFD6B0231D57726C23CA8564 /* TDLPocketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2564AE9A54AEDFAA175F0 /* TDLPocketApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07B3A367C41D99ED71D9CE92 /* TDLPocket.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TDLPocket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20B6FD40BAA78DC7FC239740 /* MediaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViews.swift; sourceTree = "<group>"; };
+		2A376F8B41396823C163A687 /* Info 2.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Info 2.plist"; sourceTree = "<group>"; };
+		33A866149D469CEB8F93EA4E /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		55A05843983DEF9334A8CE44 /* Mobile.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Mobile.xcframework; path = Frameworks/Mobile.xcframework; sourceTree = "<group>"; };
+		6763B46B91EF795D08492425 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B1F9497DBCB1938B230AC604 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B8C2564AE9A54AEDFAA175F0 /* TDLPocketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TDLPocketApp.swift; sourceTree = "<group>"; };
+		C035B9091BCCE358D1108714 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CF8E38DB0DF54EAD4C6A7C87 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F08A754130C78C31C48E887A /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ThirdPartyNotices.txt; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		07C3442B5095A51D4BE09538 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29436B571F69F16EC6A0B195 /* Mobile.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6435FEC13148F9EB8D68E9B9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				07B3A367C41D99ED71D9CE92 /* TDLPocket.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		825FE252C8C6748FB73D970C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CF8E38DB0DF54EAD4C6A7C87 /* AppModel.swift */,
+				B1F9497DBCB1938B230AC604 /* Assets.xcassets */,
+				C035B9091BCCE358D1108714 /* ContentView.swift */,
+				2A376F8B41396823C163A687 /* Info 2.plist */,
+				6763B46B91EF795D08492425 /* Info.plist */,
+				33A866149D469CEB8F93EA4E /* Keychain.swift */,
+				20B6FD40BAA78DC7FC239740 /* MediaViews.swift */,
+				B8C2564AE9A54AEDFAA175F0 /* TDLPocketApp.swift */,
+				F08A754130C78C31C48E887A /* ThirdPartyNotices.txt */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A5F34086B62FB9CBBA40F6E9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				55A05843983DEF9334A8CE44 /* Mobile.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DB6F058C270823AC99D43A5F = {
+			isa = PBXGroup;
+			children = (
+				825FE252C8C6748FB73D970C /* App */,
+				A5F34086B62FB9CBBA40F6E9 /* Frameworks */,
+				6435FEC13148F9EB8D68E9B9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D56D1DA6FB7749E06499814B /* TDLPocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA567E9A27C4EAAF2C4593E0 /* Build configuration list for PBXNativeTarget "TDLPocket" */;
+			buildPhases = (
+				B197F84DF52128852A118873 /* Sources */,
+				6A3FA4FD701EFAF7AC518E68 /* Resources */,
+				07C3442B5095A51D4BE09538 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TDLPocket;
+			packageProductDependencies = (
+			);
+			productName = TDLPocket;
+			productReference = 07B3A367C41D99ED71D9CE92 /* TDLPocket.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		087DB3C56446180283EC91F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D56D1DA6FB7749E06499814B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2234EE6AAE4089FEB34ECDB8 /* Build configuration list for PBXProject "TDLPocket" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DB6F058C270823AC99D43A5F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6435FEC13148F9EB8D68E9B9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D56D1DA6FB7749E06499814B /* TDLPocket */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A3FA4FD701EFAF7AC518E68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BDDDA10A1FD24521ED1B6164 /* Assets.xcassets in Resources */,
+				8459370DBACF9644DA609963 /* Info 2.plist in Resources */,
+				3D68BAE82E6A0F24D9B72A44 /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B197F84DF52128852A118873 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2CD825F2A5D6427704680741 /* AppModel.swift in Sources */,
+				7E739B19D7CB06645FDFA55E /* ContentView.swift in Sources */,
+				27C507BB6372930C08BA5968 /* Keychain.swift in Sources */,
+				036EC3DFF5F43EFF695BA70E /* MediaViews.swift in Sources */,
+				EFD6B0231D57726C23CA8564 /* TDLPocketApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5DB4F315124D4C4BC5FB5B6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.tdlpocket.app;
+				PRODUCT_NAME = TDLPocket;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8413DAD952C8DCAA673533A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.tdlpocket.app;
+				PRODUCT_NAME = TDLPocket;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C283D72253108CFBD91AD141 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF6A6958E44343333C0906C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2234EE6AAE4089FEB34ECDB8 /* Build configuration list for PBXProject "TDLPocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C283D72253108CFBD91AD141 /* Debug */,
+				FF6A6958E44343333C0906C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EA567E9A27C4EAAF2C4593E0 /* Build configuration list for PBXNativeTarget "TDLPocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DB4F315124D4C4BC5FB5B6F /* Debug */,
+				8413DAD952C8DCAA673533A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 087DB3C56446180283EC91F3 /* Project object */;
+}

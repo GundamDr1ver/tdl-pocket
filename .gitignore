@@ -1,0 +1,13 @@
+.DS_Store
+build/
+dist/
+Frameworks/*.xcframework/
+*.xcuserstate
+xcuserdata/
+.build/
+*.ipa
+*.p12
+*.mobileprovision
+TDLPocket 2.xcodeproj/
+TDLPocket 3.xcodeproj/
+App/Info 2.plist
